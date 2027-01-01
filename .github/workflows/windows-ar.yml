@@ -160,12 +160,12 @@ jobs:
         إصلاح اتجاه النص العربي داخل التطبيق.
 
 
-        Unofficial build. Not an official Discord or Yapfast release. Built from upstream main ($COMMIT) plus the change in
+        Unofficial build. Not an official Discord or Yapfast release. Built from feat/arabic-bidi-support ($COMMIT), based on upstream main, with the change in
         yapfast/yapfast#607. Windows x64: the Setup EXE installs for your user only; the ZIP is portable.
 
         EOF
 
         gh release create "v$VERSION" dist/windows-x64/*-windows-x64.zip dist/installer/*-windows-x64-setup.exe --target "$COMMIT"
-        --title "Yapfast v$VERSION (Arabic)" --notes-file notes.md
+        --title "Yapfast v$VERSION" --notes-file notes.md
 
         '

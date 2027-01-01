@@ -157,12 +157,11 @@ jobs:
 
         cat > notes.md <<EOF
 
-        نسخة غير رسمية من Yapfast مع دعم العربية والنصوص ثنائية الاتجاه.
+        إصلاح اتجاه النص العربي داخل التطبيق.
 
 
-        Unofficial build with Arabic and bidirectional text support. Not an official Discord or Yapfast release. Built from
-        upstream main ($COMMIT) plus the change in yapfast/yapfast#607. Windows x64: the Setup EXE installs for your user
-        only; the ZIP is portable.
+        Unofficial build. Not an official Discord or Yapfast release. Built from upstream main ($COMMIT) plus the change in
+        yapfast/yapfast#607. Windows x64: the Setup EXE installs for your user only; the ZIP is portable.
 
         EOF
 
